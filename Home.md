@@ -2,6 +2,6 @@
 
 ## Contents
 
-### Config
+### [Config](https://github.com/owenthewizard/ISP-Tweeter/wiki/Config)
 
 Information about the configuration file.
